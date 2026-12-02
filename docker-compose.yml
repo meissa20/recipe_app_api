@@ -7,6 +7,8 @@ services:
         - DEV=true
         - UID=${UID-1000}
         - GID=${GID-1000}
+        
+    image: meissa20/recipe_app_api
     user: ${UID}:${GID}
     ports:
       - "8000:8000"
