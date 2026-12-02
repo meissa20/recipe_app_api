@@ -1,0 +1,16 @@
+version: '3.8'
+services:
+  backend:
+    build: 
+      context: .
+      args:
+        - DEV=true
+        - UID=${UID-1000}
+        - GID=${GID-1000}
+    user: ${UID}:${GID}
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./app:/app
+    command: >
+      sh -c "python manage.py runserver 0.0.0.0:8000"

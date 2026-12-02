@@ -158,7 +158,7 @@ venv/
 ENV/
 env.bak/
 venv.bak/
-
+recipe_env
 # Conda environments
 conda-meta/
 
@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# txts
+used_cmds.txt
