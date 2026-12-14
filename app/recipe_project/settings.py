@@ -41,8 +41,9 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'rest_framework',
-    'rest_framework.authtoken',
+    'rest_framework.authtoken',  # needed for token authentication (Database migration)
     'drf_spectacular',
+    'recipe',
     'user',
     'core',
 ]
